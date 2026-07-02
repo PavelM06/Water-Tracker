@@ -1,0 +1,12 @@
+{
+  "daily_goal": 3100,
+  "cups": [
+    {
+      "name": "Градиентная кружка",
+      "volume": 200
+    }
+  ],
+  "today_water": 0,
+  "last_date": "2026-07-03",
+  "last_notification": "2026-07-02 23:57"
+}
